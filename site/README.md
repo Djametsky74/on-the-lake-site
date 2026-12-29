@@ -25,7 +25,7 @@ Shared look: `css/site.css`. Shared behavior and site settings: `js/site.js`. Ph
 6. **Special offer banner.** On index.html, find `SPECIAL OFFER`, remove the word `hidden`, and type the offer.
 7. **Resort site map.** Done: the printed resort map is on the Resort Map page (click it for the full-size version).
 8. **Restaurant.** Hours are confirmed (Mon-Thu 11 AM-9 PM, Fri-Sat 11 AM-10 PM, Sun 11 AM-8 PM). Still confirm with Pacific Yard House that we may use their name and menu items.
-9. **Photos still wanted:** laundry, general store, fish cleaning station, propane, and a larger beach photo (the kayak and playground photos are small but usable).
+9. **Photos still wanted:** general store, propane, and a larger beach photo (the kayak and playground photos are small but usable).
 
 ## Editing
 Each page is a normal HTML file you can edit in any text editor. Rates appear on index.html and ways-to-stay.html. If you regenerate pages from `site-build.py` (kept next to this folder in the project files), edits made directly to the HTML will be overwritten.
